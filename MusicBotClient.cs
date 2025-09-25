@@ -35,9 +35,8 @@ namespace DiscordBot_Taha_Zaki
         }
         
         public async Task Startasync()    // Uses token here to initialize bot
-        {   
-            //SECRET TOKEN
-            await _client.LoginAsync(TokenType.Bot, "");
+        {
+            await _client.LoginAsync(TokenType.Bot, "Nzk4MjMwNjUzMjQxMzkzMjEz.X_yAOg.l_5Tpdzy95gmcIG3FcKZottvPmU");
             await _client.StartAsync();
             _client.Log += LogAsync;
             _services = SetUpServices();
